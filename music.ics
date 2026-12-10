@@ -6,78 +6,8 @@ X-WR-TIMEZONE:America/New_York
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:e8cfda677a4e0c23f0e2ed416b33b43e@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261208T190000
-DTEND;TZID=America/New_York:20261208T220000
-SUMMARY:The Notebook - The Musical
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: The Notebook - The Musical\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-notebook-the-musical
-URL:https://www.thebostoncalendar.com/events/the-notebook-the-musical
-END:VEVENT
-BEGIN:VEVENT
-UID:cdd5e363da2d35392d676f959ece15bc@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261208T193000
-DTEND;TZID=America/New_York:20261208T223000
-SUMMARY:Live Music Tuesdays at Telegraph Hill
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Live Music Tuesdays at Telegraph Hill\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-tuesdays-at-telegraph-hill--200
-URL:https://www.thebostoncalendar.com/events/live-music-tuesdays-at-telegraph-hill--200
-END:VEVENT
-BEGIN:VEVENT
-UID:b518e1bd5881ff6ebd23e65dcddb304f@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261208T200000
-DTEND;TZID=America/New_York:20261208T230000
-SUMMARY:Holiday Spectacular: Nutcracker Suite with Diamond Cut Big Band
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Holiday Spectacular: Nutcracker Suite with Diamond Cut Big Band\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/holiday-spectacular-nutcracker-suite-with-diamond-cut-big-band
-URL:https://www.thebostoncalendar.com/events/holiday-spectacular-nutcracker-suite-with-diamond-cut-big-band
-END:VEVENT
-BEGIN:VEVENT
-UID:0c702ef4f786c2abe53e2b3f1f00a3f9@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261209T180000
-DTEND;TZID=America/New_York:20261209T210000
-SUMMARY:Music Bingo at CanalSide
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Music Bingo at CanalSide\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/music-bingo-at-canalside--14
-URL:https://www.thebostoncalendar.com/events/music-bingo-at-canalside--14
-END:VEVENT
-BEGIN:VEVENT
-UID:0fbe935eadc2e142e6c833ea66062e8e@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261209T183000
-DTEND;TZID=America/New_York:20261209T213000
-SUMMARY:Live Music at Rosa y Marigold
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Live Music at Rosa y Marigold\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-rosa-y-marigold--6
-URL:https://www.thebostoncalendar.com/events/live-music-at-rosa-y-marigold--6
-END:VEVENT
-BEGIN:VEVENT
-UID:1b863a60659dcfe10bd9fb419f3dc8d5@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261209T190000
-DTEND;TZID=America/New_York:20261209T220000
-SUMMARY:A Community in Song: NEMPAC Holiday Concert
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: A Community in Song: NEMPAC Holiday Concert\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/a-community-in-song-nempac-holiday-concert
-URL:https://www.thebostoncalendar.com/events/a-community-in-song-nempac-holiday-concert
-END:VEVENT
-BEGIN:VEVENT
-UID:f6d056d6acf48d0f5f8d4b8ca679f49b@bostonevents
-DTSTAMP:20261206T200634Z
-DTSTART;TZID=America/New_York:20261209T200000
-DTEND;TZID=America/New_York:20261209T230000
-SUMMARY:Live Band Line Dancing at Loretta's
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Live Band Line Dancing at Loretta's\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-band-line-dancing-at-loretta-s--35
-URL:https://www.thebostoncalendar.com/events/live-band-line-dancing-at-loretta-s--35
-END:VEVENT
-BEGIN:VEVENT
 UID:760f4f1cdf60e2b1a713cc292a5d676e@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Jazz Night @ Long Live Roxbury
@@ -87,7 +17,7 @@ URL:https://www.thebostoncalendar.com/events/jazz-night-long-live-roxbury--153
 END:VEVENT
 BEGIN:VEVENT
 UID:949a9096ba77773c41c3cfe4fdb76161@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261210T180000
 DTEND;TZID=America/New_York:20261210T210000
 SUMMARY:Live Music – Keith Crocker
@@ -97,7 +27,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-keith-crocker
 END:VEVENT
 BEGIN:VEVENT
 UID:1081d46beb9acd10e6877be76d1c6cf0@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261210T181000
 DTEND;TZID=America/New_York:20261210T211000
 SUMMARY:Adult Musical Theater Classes at Urbanity Dance!
@@ -107,7 +37,7 @@ URL:https://www.thebostoncalendar.com/events/adult-musical-theater-classes-at-ur
 END:VEVENT
 BEGIN:VEVENT
 UID:9f122c81a4c0dc9d39e48c021f41c7ee@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261210T183000
 DTEND;TZID=America/New_York:20261210T213000
 SUMMARY:Live Music Thursdays at Ward 4
@@ -117,7 +47,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-thursdays-at-ward-4--201
 END:VEVENT
 BEGIN:VEVENT
 UID:d68622eb5a438ca24a7fd4abe6ca6a73@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261210T200000
 DTEND;TZID=America/New_York:20261210T230000
 SUMMARY:Ornithology - A Stand-Up Comedy Show with Live Music
@@ -127,7 +57,7 @@ URL:https://www.thebostoncalendar.com/events/ornithology-a-stand-up-comedy-show-
 END:VEVENT
 BEGIN:VEVENT
 UID:df5e315ee0cb121b66a07d49d9b7e83d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T180000
 DTEND;TZID=America/New_York:20261211T210000
 SUMMARY:Friday LIVE MUSIC • BBQ •DINNER
@@ -137,7 +67,7 @@ URL:https://www.thebostoncalendar.com/events/friday-live-music--46
 END:VEVENT
 BEGIN:VEVENT
 UID:188321d99aa87064af7f502384771aac@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T183000
 DTEND;TZID=America/New_York:20261211T213000
 SUMMARY:Friday Live Music & Dinner\ Salyse live Performance
@@ -147,7 +77,7 @@ URL:https://www.thebostoncalendar.com/events/friday-live-music-dinner--11
 END:VEVENT
 BEGIN:VEVENT
 UID:cbbb6cd72862bd156c21c24d8446a605@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T220000
 SUMMARY:Musicians Playground Happy Hour
@@ -157,7 +87,7 @@ URL:https://www.thebostoncalendar.com/events/musicians-playground-happy-hour--2
 END:VEVENT
 BEGIN:VEVENT
 UID:cbaa50ac844e57bd6c1811bb3c5d367a@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T190000
 DTEND;TZID=America/New_York:20261211T220000
 SUMMARY:Musicians Playground December Happy Hour Performance
@@ -167,7 +97,7 @@ URL:https://www.thebostoncalendar.com/events/musicians-playground-december-happy
 END:VEVENT
 BEGIN:VEVENT
 UID:5d194c092eb3af0401429a52da5c62f7@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T193000
 DTEND;TZID=America/New_York:20261211T223000
 SUMMARY:Holiday Pops with the Firebird Pops Orchestra
@@ -177,7 +107,7 @@ URL:https://www.thebostoncalendar.com/events/holiday-pops-with-the-firebird-pops
 END:VEVENT
 BEGIN:VEVENT
 UID:a9dcd1d735404afdea1d7663d45751fa@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T193000
 DTEND;TZID=America/New_York:20261211T223000
 SUMMARY:Christmas with The Copley Singers
@@ -187,7 +117,7 @@ URL:https://www.thebostoncalendar.com/events/christmas-with-the-copley-singers
 END:VEVENT
 BEGIN:VEVENT
 UID:c64ca35a61e913c3b104ce032501a738@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261211T200000
 DTEND;TZID=America/New_York:20261211T230000
 SUMMARY:Kiniwe
@@ -196,8 +126,228 @@ DESCRIPTION:Event info: Kiniwe\n\nInfo/Tickets: https://www.thebostoncalendar.co
 URL:https://www.thebostoncalendar.com/events/kiniwe
 END:VEVENT
 BEGIN:VEVENT
+UID:bd73b7881245b5665a65c08c5adfbe3b@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:A Charlie Brown Christmas - Live Concert
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: A Charlie Brown Christmas - Live Concert\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/a-charlie-brown-christmas-live-concert
+URL:https://www.thebostoncalendar.com/events/a-charlie-brown-christmas-live-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:4cbb2833ba9046b7478eba2c24b5b1ad@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:The Notebook - The Musical
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Notebook - The Musical\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-notebook-the-musical
+URL:https://www.thebostoncalendar.com/events/the-notebook-the-musical
+END:VEVENT
+BEGIN:VEVENT
+UID:966405b4ac4b906d4ff2a87d3d9adfbd@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Grace by Nia: Supper Club & Live Music | Boston Seaport
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Grace by Nia: Supper Club & Live Music | Boston Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/grace-by-nia-supper-club-live-music-boston-seaport
+URL:https://www.thebostoncalendar.com/events/grace-by-nia-supper-club-live-music-boston-seaport
+END:VEVENT
+BEGIN:VEVENT
+UID:39ad835b18a4ff7d7eb8f928e9e7e7e9@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:20 Places to Enjoy Free Live Music in Boston for Every Day of the Week
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: 20 Places to Enjoy Free Live Music in Boston for Every Day of the Week\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/20-places-to-enjoy-free-live-music-in-boston-for-every-day-of-the-week
+URL:https://www.thebostoncalendar.com/events/20-places-to-enjoy-free-live-music-in-boston-for-every-day-of-the-week
+END:VEVENT
+BEGIN:VEVENT
+UID:a75d2ef842471baadd61498081979b39@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:The Beehive | Restaurant & Jazz Club in the South End
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Beehive | Restaurant & Jazz Club in the South End\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-beehive-restaurant-jazz-club-in-the-south-end
+URL:https://www.thebostoncalendar.com/events/the-beehive-restaurant-jazz-club-in-the-south-end
+END:VEVENT
+BEGIN:VEVENT
+UID:021a0515dc75f395e3b7db31944f4f4f@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Park City Southie: Outdoor Bar, Restaurant, & Music Venue Now Open
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Park City Southie: Outdoor Bar, Restaurant, & Music Venue Now Open\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/park-city-a-new-southie-bar-restaurant-music-venue
+URL:https://www.thebostoncalendar.com/events/park-city-a-new-southie-bar-restaurant-music-venue
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf5ef7a8c507897b6def3150d6921e9@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Remnant Satellite
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Remnant Satellite\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-remnant-satellite
+URL:https://www.thebostoncalendar.com/events/live-music-at-remnant-satellite
+END:VEVENT
+BEGIN:VEVENT
+UID:24b646c36207ebccd771860d0439900a@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Aeronaut Brewing | Somerville
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Aeronaut Brewing | Somerville\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-aeronaut-brewery-somerville
+URL:https://www.thebostoncalendar.com/events/live-music-at-aeronaut-brewery-somerville
+END:VEVENT
+BEGIN:VEVENT
+UID:afc5bd3867afd65003866a2b45bbff6c@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Wally's Café Jazz Club | South End
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Wally's Café Jazz Club | South End\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-wally-s-cafe-jazz-club-south-end
+URL:https://www.thebostoncalendar.com/events/live-music-at-wally-s-cafe-jazz-club-south-end
+END:VEVENT
+BEGIN:VEVENT
+UID:70a0a776705d9a264342ced2d0ad24ec@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:The Beehive: Bohemian Eatery, Bar & Live Music | South End
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Beehive: Bohemian Eatery, Bar & Live Music | South End\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-beehive-bohemian-eatery-bar-live-music-south-end
+URL:https://www.thebostoncalendar.com/events/the-beehive-bohemian-eatery-bar-live-music-south-end
+END:VEVENT
+BEGIN:VEVENT
+UID:74b3259301edb11353a0c2f39c9c8825@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Blue Bandana Relics | Vintage Store in Union Square
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Blue Bandana Relics | Vintage Store in Union Square\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/blue-bandana-relics-vintage-store-in-union-square
+URL:https://www.thebostoncalendar.com/events/blue-bandana-relics-vintage-store-in-union-square
+END:VEVENT
+BEGIN:VEVENT
+UID:085f15fe3aee4d066bba17f3558d0ee7@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at The Bebop | Back Bay
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at The Bebop | Back Bay\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-the-bebop-back-bay
+URL:https://www.thebostoncalendar.com/events/live-music-at-the-bebop-back-bay
+END:VEVENT
+BEGIN:VEVENT
+UID:e85dc4e6e7c770976f61ed7d07f7cceb@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Grace by Nia | Supper Club & Live Music in Seaport
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Grace by Nia | Supper Club & Live Music in Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/grace-by-nia-supper-club-live-music-in-seaport
+URL:https://www.thebostoncalendar.com/events/grace-by-nia-supper-club-live-music-in-seaport
+END:VEVENT
+BEGIN:VEVENT
+UID:e39dfc972da618e0a9321ae0378732ea@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Free Live Music Every Night of the Week at Burren Somerville
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Free Live Music Every Night of the Week at Burren Somerville\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-burren-live-music
+URL:https://www.thebostoncalendar.com/events/the-burren-live-music
+END:VEVENT
+BEGIN:VEVENT
+UID:6451d944fd4a334769b00fd7a8a3a792@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at McCarthy's and Toad
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at McCarthy's and Toad\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-mccarthy-s-and-toad
+URL:https://www.thebostoncalendar.com/events/live-music-at-mccarthy-s-and-toad
+END:VEVENT
+BEGIN:VEVENT
+UID:b8debec1afd83bc6846ca0a6c4f5815b@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Bostonia Public House | Downtown
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Bostonia Public House | Downtown\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-bostonia-public-house-downtown--2
+URL:https://www.thebostoncalendar.com/events/live-music-at-bostonia-public-house-downtown--2
+END:VEVENT
+BEGIN:VEVENT
+UID:f9c32736dec437a54b8bb1c7eb3f9aaa@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Capo
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Capo\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-capo
+URL:https://www.thebostoncalendar.com/events/live-music-at-capo
+END:VEVENT
+BEGIN:VEVENT
+UID:7b5ae1883c990ab8b02003f4d363201a@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Mastro's Ocean Club | Seaport
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Mastro's Ocean Club | Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-mastro-s-ocean-club-seaport
+URL:https://www.thebostoncalendar.com/events/live-music-at-mastro-s-ocean-club-seaport
+END:VEVENT
+BEGIN:VEVENT
+UID:beef9504eddc0d9c1b70dbe3164dd460@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at Loretta's Last Call
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at Loretta's Last Call\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-loretta-s-last-call
+URL:https://www.thebostoncalendar.com/events/live-music-at-loretta-s-last-call
+END:VEVENT
+BEGIN:VEVENT
+UID:408c20c201fcc941cb8edb4906b91518@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Live Music at The Burren | Davis Square
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Live Music at The Burren | Davis Square\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/live-music-at-the-burren-davis-square
+URL:https://www.thebostoncalendar.com/events/live-music-at-the-burren-davis-square
+END:VEVENT
+BEGIN:VEVENT
+UID:c1f07196f0c3ae562cea794e6b35b6d8@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Boston International Music Competition 2027 - Premier
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Boston International Music Competition 2027 - Premier\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/boston-international-music-competition-2027-premier
+URL:https://www.thebostoncalendar.com/events/boston-international-music-competition-2027-premier
+END:VEVENT
+BEGIN:VEVENT
+UID:ac773904ebdc1769cf671dd32d33f4de@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Red Room at Cafe 939: Free & Cheap Concerts at Berklee College of Music
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Red Room at Cafe 939: Free & Cheap Concerts at Berklee College of Music\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/red-room-at-cafe-939
+URL:https://www.thebostoncalendar.com/events/red-room-at-cafe-939
+END:VEVENT
+BEGIN:VEVENT
 UID:d70c2ff3f97f7a92ca05a20bd5d3088f@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:The Great Holiday Celebration! A Tufts University Wind Ensemble Holiday Pops
@@ -207,7 +357,7 @@ URL:https://www.thebostoncalendar.com/events/the-great-holiday-music-parade-a-tu
 END:VEVENT
 BEGIN:VEVENT
 UID:50c5b17bc16df60047a4f83e4d67969a@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T130000
 DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:Holiday Pops with the Firebird Pops Orchestra
@@ -217,7 +367,7 @@ URL:https://www.thebostoncalendar.com/events/holiday-pops-with-the-firebird-pops
 END:VEVENT
 BEGIN:VEVENT
 UID:abe6facdd18b90a97f784b1d351e3120@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T140000
 DTEND;TZID=America/New_York:20261212T170000
 SUMMARY:Warm Starry Dome: A Free Choral Concert in Cambridge
@@ -227,7 +377,7 @@ URL:https://www.thebostoncalendar.com/events/warm-starry-dome-a-free-choral-conc
 END:VEVENT
 BEGIN:VEVENT
 UID:ae13d506cb006efae561aa86d6690a7b@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T160000
 DTEND;TZID=America/New_York:20261212T190000
 SUMMARY:Traditional Irish Music Sessions at The Druid
@@ -237,7 +387,7 @@ URL:https://www.thebostoncalendar.com/events/traditional-irish-music-sessions-at
 END:VEVENT
 BEGIN:VEVENT
 UID:16b95172f11f10223a90384c4cc6786f@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T170000
 DTEND;TZID=America/New_York:20261212T200000
 SUMMARY:Holiday Pops with the Firebird Pops Orchestra
@@ -247,7 +397,7 @@ URL:https://www.thebostoncalendar.com/events/holiday-pops-with-the-firebird-pops
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e85d2858f4156434e72b35395baad6@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T220000
 SUMMARY:NieR: Orchestra Concert
@@ -257,7 +407,7 @@ URL:https://www.thebostoncalendar.com/events/nier-orchestra-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c5b6d433e25fc06dcc29dc75417c22@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T220000
 SUMMARY:Holiday Concert with Harvey Reid and Joyce Andersen
@@ -267,17 +417,17 @@ URL:https://www.thebostoncalendar.com/events/holiday-concert-with-harvey-reid-an
 END:VEVENT
 BEGIN:VEVENT
 UID:96e6614a5e38e1e6b861a5d984116e49@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T220000
 SUMMARY:19-Piece Compaq Big Band w/ Guest Vocalist Julia Danielle at Andres Institute Holiday Fundraiser Concert
 LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: 19-Piece Compaq Big Band w/ Guest Vocalist Julia Danielle at Andres Institute Holiday Fundraiser Concert\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/19-piece-compaq-big-band-w-guest-vocalist-julia-danielle-at-andres-institute-holiday-fundraiser-concert--2
-URL:https://www.thebostoncalendar.com/events/19-piece-compaq-big-band-w-guest-vocalist-julia-danielle-at-andres-institute-holiday-fundraiser-concert--2
+DESCRIPTION:Event info: 19-Piece Compaq Big Band w/ Guest Vocalist Julia Danielle at Andres Institute Holiday Fundraiser Concert\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/19-piece-compaq-big-band-w-guest-vocalist-julia-danielle-at-andres-institute-holiday-fundraiser-concert
+URL:https://www.thebostoncalendar.com/events/19-piece-compaq-big-band-w-guest-vocalist-julia-danielle-at-andres-institute-holiday-fundraiser-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:c1278b38e47cbdd07f05a149214df34e@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T190000
 DTEND;TZID=America/New_York:20261212T220000
 SUMMARY:We See His Glory: A Christmas Concert with the Daughters of St. Paul
@@ -287,7 +437,7 @@ URL:https://www.thebostoncalendar.com/events/we-see-his-glory-a-christmas-concer
 END:VEVENT
 BEGIN:VEVENT
 UID:8f42543dbf989d02ad1708993722f4d3@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T193000
 DTEND;TZID=America/New_York:20261212T223000
 SUMMARY:Aardvark Jazz 54th Annual Christmas Concert
@@ -297,7 +447,7 @@ URL:https://www.thebostoncalendar.com/events/aardvark-jazz-54th-annual-christmas
 END:VEVENT
 BEGIN:VEVENT
 UID:f15febb817f1893edd9899b57ee8d072@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T200000
 DTEND;TZID=America/New_York:20261212T230000
 SUMMARY:The 8-Bit Big Band - The Great Video Game Songbook - Boston, MA
@@ -307,7 +457,7 @@ URL:https://www.thebostoncalendar.com/events/the-8-bit-big-band-the-great-video-
 END:VEVENT
 BEGIN:VEVENT
 UID:4fd3b9cdbd15e2a2402acf6552daec9c@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T200000
 DTEND;TZID=America/New_York:20261212T230000
 SUMMARY:The 8-Bit Big Band: The Great Video Game Songbook
@@ -317,7 +467,7 @@ URL:https://www.thebostoncalendar.com/events/the-8-bit-big-band-the-great-video-
 END:VEVENT
 BEGIN:VEVENT
 UID:40b490f7f0ac8c264cfc67782b86ba96@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261212T200000
 DTEND;TZID=America/New_York:20261212T230000
 SUMMARY:Saturday Live Music With Tommy Flynn
@@ -327,7 +477,7 @@ URL:https://www.thebostoncalendar.com/events/saturday-live-music-with-tommy-flyn
 END:VEVENT
 BEGIN:VEVENT
 UID:4c2961c2a316dfda3c4cba0292a2115f@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T113000
 DTEND;TZID=America/New_York:20261213T143000
 SUMMARY:Sunday Jazz Brunch
@@ -337,7 +487,7 @@ URL:https://www.thebostoncalendar.com/events/sunday-jazz-brunch--60
 END:VEVENT
 BEGIN:VEVENT
 UID:0db730ab2c336f3c870ddacf2d20cccf@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T130000
 DTEND;TZID=America/New_York:20261213T160000
 SUMMARY:Aster Trio: A Musical Afternoon
@@ -346,8 +496,18 @@ DESCRIPTION:Event info: Aster Trio: A Musical Afternoon\n\nInfo/Tickets: https:/
 URL:https://www.thebostoncalendar.com/events/aster-trio-a-musical-afternoon
 END:VEVENT
 BEGIN:VEVENT
+UID:872e5b2ba783ba6b60641da067658689@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20261213T130000
+DTEND;TZID=America/New_York:20261213T160000
+SUMMARY:VoiceLab A Cappella Winter Concert
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: VoiceLab A Cappella Winter Concert\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/voicelab-a-cappella-winter-concert--2
+URL:https://www.thebostoncalendar.com/events/voicelab-a-cappella-winter-concert--2
+END:VEVENT
+BEGIN:VEVENT
 UID:0f46c0f13a8f5ffa26958d7eb6ad0ee5@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T140000
 DTEND;TZID=America/New_York:20261213T170000
 SUMMARY:Live Music Sundays
@@ -357,7 +517,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-sundays--206
 END:VEVENT
 BEGIN:VEVENT
 UID:655d2a990967b8b7d5a5ae124c729e14@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T140000
 DTEND;TZID=America/New_York:20261213T170000
 SUMMARY:Annual Holiday Concert
@@ -367,7 +527,7 @@ URL:https://www.thebostoncalendar.com/events/annual-holiday-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2f6f080e5ebf5666a053287f35fc6e35@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Christmas with the Copley Singers at the Cathedral!
@@ -377,7 +537,7 @@ URL:https://www.thebostoncalendar.com/events/christmas-with-the-copley-singers-a
 END:VEVENT
 BEGIN:VEVENT
 UID:c897fb5ed2d629ef8ee830d4be0be9b4@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Concerts at the Crane: Steve Frieder Jazz Quartet
@@ -387,7 +547,7 @@ URL:https://www.thebostoncalendar.com/events/concerts-at-the-crane-steve-frieder
 END:VEVENT
 BEGIN:VEVENT
 UID:b1f31317c10ea67ad3b43ec578b89f35@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:Sunday Concert Series: Tufts Flute Ensemble
@@ -397,7 +557,7 @@ URL:https://www.thebostoncalendar.com/events/sunday-concert-series-tufts-flute-e
 END:VEVENT
 BEGIN:VEVENT
 UID:ef4f7cb65f749e386cb3ec78805be45f@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T150000
 DTEND;TZID=America/New_York:20261213T180000
 SUMMARY:We See His Glory: A Christmas Concert with the Daughters of St. Paul
@@ -407,7 +567,7 @@ URL:https://www.thebostoncalendar.com/events/we-see-his-glory-a-christmas-concer
 END:VEVENT
 BEGIN:VEVENT
 UID:5f67f3a20e71ee4022b5dd49fc9826e9@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T190000
 SUMMARY:Cambridge Symphony Orchestra: Holiday Pops
@@ -417,7 +577,7 @@ URL:https://www.thebostoncalendar.com/events/cambridge-symphony-orchestra-holida
 END:VEVENT
 BEGIN:VEVENT
 UID:33fe291c6700f9053084303662b0832f@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T190000
 SUMMARY:A Master Singers Christmas: In Dulci Jubilo
@@ -427,7 +587,7 @@ URL:https://www.thebostoncalendar.com/events/a-master-singers-christmas-in-dulci
 END:VEVENT
 BEGIN:VEVENT
 UID:b69497735eb37424828329088d8a4fe2@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T190000
 SUMMARY:Boston Civic Symphony Family Holiday concert
@@ -437,7 +597,7 @@ URL:https://www.thebostoncalendar.com/events/boston-civic-symphony-family-holida
 END:VEVENT
 BEGIN:VEVENT
 UID:8dff9275c7b87e0694e0c8a3cf7a9e3c@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T160000
 DTEND;TZID=America/New_York:20261213T190000
 SUMMARY:QArts Gallery Jazz Series - Nate Radley Trio
@@ -447,7 +607,7 @@ URL:https://www.thebostoncalendar.com/events/qarts-gallery-jazz-series-nate-radl
 END:VEVENT
 BEGIN:VEVENT
 UID:7708f9ac247f04526b1320521435bdb8@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T180000
 DTEND;TZID=America/New_York:20261213T210000
 SUMMARY:Coro Dante Italian Christmas concert
@@ -457,7 +617,7 @@ URL:https://www.thebostoncalendar.com/events/coro-dante-italian-christmas-concer
 END:VEVENT
 BEGIN:VEVENT
 UID:0ad24adff0167eee3aed6c0f49c968c3@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T190000
 DTEND;TZID=America/New_York:20261213T220000
 SUMMARY:Music For Food: Connections
@@ -467,7 +627,7 @@ URL:https://www.thebostoncalendar.com/events/music-for-food-connections
 END:VEVENT
 BEGIN:VEVENT
 UID:efef8f5ed9659b4a140a97fe05833d40@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261213T200000
 DTEND;TZID=America/New_York:20261213T230000
 SUMMARY:Lord Huron - Boston, MA - 23 Nights at the Broken Bottle Traveling Residency Tour
@@ -477,7 +637,7 @@ URL:https://www.thebostoncalendar.com/events/lord-huron-boston-ma-23-nights-at-t
 END:VEVENT
 BEGIN:VEVENT
 UID:786232a72bf5adeb19a15183f1ed6ffd@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261214T190000
 DTEND;TZID=America/New_York:20261214T220000
 SUMMARY:Apollo Club Concert
@@ -487,7 +647,7 @@ URL:https://www.thebostoncalendar.com/events/apollo-club-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:19ec93a583c88b037f4db87428b4a610@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261214T200000
 DTEND;TZID=America/New_York:20261214T230000
 SUMMARY:Arab Music Ensemble
@@ -497,7 +657,7 @@ URL:https://www.thebostoncalendar.com/events/arab-music-ensemble
 END:VEVENT
 BEGIN:VEVENT
 UID:9411adfe44d560156c8bbc6d5ed55384@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261215T193000
 DTEND;TZID=America/New_York:20261215T223000
 SUMMARY:Live Music Tuesdays at Telegraph Hill
@@ -507,7 +667,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-tuesdays-at-telegraph-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:8887ebf74a5f7bb9a9ce77d8fb18d874@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261216T180000
 DTEND;TZID=America/New_York:20261216T210000
 SUMMARY:Music Bingo: Holiday Songs Edition
@@ -517,7 +677,7 @@ URL:https://www.thebostoncalendar.com/events/music-bingo-holiday-songs-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:7b5cc8fe0ea41e352ccbdbb3b0a34a78@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T213000
 SUMMARY:Live Music at Rosa y Marigold
@@ -527,7 +687,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-at-rosa-y-marigold--7
 END:VEVENT
 BEGIN:VEVENT
 UID:910340c619adcb9fce278254f4d4e077@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T220000
 SUMMARY:John Muratore Holiday Carriage House Concert
@@ -537,7 +697,7 @@ URL:https://www.thebostoncalendar.com/events/john-muratore-holiday-carriage-hous
 END:VEVENT
 BEGIN:VEVENT
 UID:04caea69f55bea740f0ac2d3f5b464b8@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261216T200000
 DTEND;TZID=America/New_York:20261216T230000
 SUMMARY:Live Band Line Dancing at Loretta's
@@ -547,7 +707,7 @@ URL:https://www.thebostoncalendar.com/events/live-band-line-dancing-at-loretta-s
 END:VEVENT
 BEGIN:VEVENT
 UID:81e1d150f2840f65c5f2eb4c580a72a4@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Detour Live Music Sessions
@@ -557,7 +717,7 @@ URL:https://www.thebostoncalendar.com/events/detour-live-music-sessions
 END:VEVENT
 BEGIN:VEVENT
 UID:08bd487c97ff056b154643627c875c69@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Jazz Night @ Long Live Roxbury
@@ -567,7 +727,7 @@ URL:https://www.thebostoncalendar.com/events/jazz-night-long-live-roxbury--154
 END:VEVENT
 BEGIN:VEVENT
 UID:aa2d80692208b0c326ae983468d0891c@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T210000
 SUMMARY:Live Music – Chris (Martinez) and Steph
@@ -577,7 +737,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-chris-martinez-and-steph
 END:VEVENT
 BEGIN:VEVENT
 UID:123abc9231fff6d3a8ee1a64b55291e3@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261217T183000
 DTEND;TZID=America/New_York:20261217T213000
 SUMMARY:Live Music Thursdays at Ward 4
@@ -587,7 +747,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-thursdays-at-ward-4--202
 END:VEVENT
 BEGIN:VEVENT
 UID:1a027d99c42b942049b33899a11bad0d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261217T193000
 DTEND;TZID=America/New_York:20261217T223000
 SUMMARY:Livingston Taylor - a Benefit Concert for the Guitar Museum of New England
@@ -597,7 +757,7 @@ URL:https://www.thebostoncalendar.com/events/livingston-taylor-a-benefit-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:64a2304a52e4ea86415092e6f87264b6@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261218T180000
 DTEND;TZID=America/New_York:20261218T210000
 SUMMARY:Friday LIVE MUSIC • BBQ •DINNER
@@ -607,7 +767,7 @@ URL:https://www.thebostoncalendar.com/events/friday-live-music--47
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad438eeb865c8c436e5121102bdc556@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261218T183000
 DTEND;TZID=America/New_York:20261218T213000
 SUMMARY:Friday Live Music & Dinner\ Salyse live Performance
@@ -617,7 +777,7 @@ URL:https://www.thebostoncalendar.com/events/friday-live-music-dinner--12
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5fc45155aa89a909d0cded0d61f190@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261218T193000
 DTEND;TZID=America/New_York:20261218T223000
 SUMMARY:Boston Celtics vs. Utah Jazz
@@ -627,7 +787,7 @@ URL:https://www.thebostoncalendar.com/events/boston-celtics-vs-utah-jazz--3
 END:VEVENT
 BEGIN:VEVENT
 UID:af2bfac631f16f0ea7435efea4dfa427@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261218T200000
 DTEND;TZID=America/New_York:20261218T230000
 SUMMARY:Alter Ego Party Band
@@ -637,7 +797,7 @@ URL:https://www.thebostoncalendar.com/events/alter-ego-party-band
 END:VEVENT
 BEGIN:VEVENT
 UID:914b6329f6cd5cdd8b4528f51e2b4307@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T190000
 SUMMARY:Traditional Irish Music Sessions at The Druid
@@ -647,7 +807,7 @@ URL:https://www.thebostoncalendar.com/events/traditional-irish-music-sessions-at
 END:VEVENT
 BEGIN:VEVENT
 UID:afdbbd8ea7b0b3675f36a0ee217278c9@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T200000
 SUMMARY:Holiday Concert
@@ -657,7 +817,7 @@ URL:https://www.thebostoncalendar.com/events/holiday-concert--2
 END:VEVENT
 BEGIN:VEVENT
 UID:08d8bdbdd8b67eb1999c3fbbfc2ed397@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261219T190000
 DTEND;TZID=America/New_York:20261219T220000
 SUMMARY:'The Merriest' Holiday Spectacular
@@ -667,7 +827,7 @@ URL:https://www.thebostoncalendar.com/events/the-merriest-holiday-spectacular
 END:VEVENT
 BEGIN:VEVENT
 UID:2d37c241ae3b3df0037e9a4868bf750d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T113000
 DTEND;TZID=America/New_York:20261220T143000
 SUMMARY:Sunday Jazz Brunch
@@ -677,7 +837,7 @@ URL:https://www.thebostoncalendar.com/events/sunday-jazz-brunch--61
 END:VEVENT
 BEGIN:VEVENT
 UID:ed566c69a266ff2dd3e63190b5ac0118@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T140000
 DTEND;TZID=America/New_York:20261220T170000
 SUMMARY:Live Music Sundays
@@ -687,7 +847,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-sundays--207
 END:VEVENT
 BEGIN:VEVENT
 UID:9c3c258d0f0867881ccd2397ecc7a0d4@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T140000
 DTEND;TZID=America/New_York:20261220T170000
 SUMMARY:Holigays
@@ -697,7 +857,7 @@ URL:https://www.thebostoncalendar.com/events/holigays--7
 END:VEVENT
 BEGIN:VEVENT
 UID:52f07afde8836aef74b4b0ac67fcb9f4@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T173000
 DTEND;TZID=America/New_York:20261220T203000
 SUMMARY:19-Piece Compaq w/ Special Guest Vocalist Anaïs Reno at 'Boston's Big Band Christmas' at City Winery
@@ -707,7 +867,7 @@ URL:https://www.thebostoncalendar.com/events/19-piece-compaq-w-special-guest-voc
 END:VEVENT
 BEGIN:VEVENT
 UID:2fa8d58e6214a9a403882f999a99e734@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T180000
 DTEND;TZID=America/New_York:20261220T210000
 SUMMARY:Holiday Party w/ Stand-Up Comedy & Live Band Karaoke!
@@ -717,7 +877,7 @@ URL:https://www.thebostoncalendar.com/events/holiday-party-w-live-band-karaoke
 END:VEVENT
 BEGIN:VEVENT
 UID:ad42fc4f05f93182fa41ce81f998e7a3@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261220T193000
 DTEND;TZID=America/New_York:20261220T223000
 SUMMARY:Into the Depths: Bass Clarinet Ensemble Music for the Solstice
@@ -727,7 +887,7 @@ URL:https://www.thebostoncalendar.com/events/into-the-depths-bass-clarinet-ensem
 END:VEVENT
 BEGIN:VEVENT
 UID:d476ffece94bee53323305f3294a0ac3@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261222T193000
 DTEND;TZID=America/New_York:20261222T223000
 SUMMARY:Live Music Tuesdays at Telegraph Hill
@@ -737,7 +897,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-tuesdays-at-telegraph-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:6eabae70826a0cd45622944be54355ac@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261223T183000
 DTEND;TZID=America/New_York:20261223T213000
 SUMMARY:Live Music at Rosa y Marigold
@@ -747,7 +907,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-at-rosa-y-marigold--8
 END:VEVENT
 BEGIN:VEVENT
 UID:ae2749c910f7d983134fd2fa33ca609c@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Music for the Holly Days
@@ -757,7 +917,7 @@ URL:https://www.thebostoncalendar.com/events/music-for-the-holly-days--9
 END:VEVENT
 BEGIN:VEVENT
 UID:7c3535ffa40313d1c823b432fffd4f85@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261223T200000
 DTEND;TZID=America/New_York:20261223T230000
 SUMMARY:Live Band Line Dancing at Loretta's
@@ -767,7 +927,7 @@ URL:https://www.thebostoncalendar.com/events/live-band-line-dancing-at-loretta-s
 END:VEVENT
 BEGIN:VEVENT
 UID:917cff9fcdc8110bb96bdec73d669864@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261224T180000
 DTEND;TZID=America/New_York:20261224T210000
 SUMMARY:Jazz Night @ Long Live Roxbury
@@ -777,7 +937,7 @@ URL:https://www.thebostoncalendar.com/events/jazz-night-long-live-roxbury--155
 END:VEVENT
 BEGIN:VEVENT
 UID:10613a01b3e59726ddb3c8eb66813bc9@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261224T183000
 DTEND;TZID=America/New_York:20261224T213000
 SUMMARY:Live Music Thursdays at Ward 4
@@ -787,7 +947,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-thursdays-at-ward-4--203
 END:VEVENT
 BEGIN:VEVENT
 UID:4e4d5fff3c7bbd18ddf5eb4bd630f55d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261225T183000
 DTEND;TZID=America/New_York:20261225T213000
 SUMMARY:Friday Live Music & Dinner\ Salyse live Performance
@@ -797,7 +957,7 @@ URL:https://www.thebostoncalendar.com/events/friday-live-music-dinner--13
 END:VEVENT
 BEGIN:VEVENT
 UID:922dfd4ede591f63a105de14a4a589ef@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261226T160000
 DTEND;TZID=America/New_York:20261226T190000
 SUMMARY:Traditional Irish Music Sessions at The Druid
@@ -807,7 +967,7 @@ URL:https://www.thebostoncalendar.com/events/traditional-irish-music-sessions-at
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2b4dba3958a183f0f2116b2bc70374@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:Greg Abate Jazz Quartet
@@ -817,7 +977,7 @@ URL:https://www.thebostoncalendar.com/events/greg-abate-jazz-quartet--4
 END:VEVENT
 BEGIN:VEVENT
 UID:a38043895e9384eeaacf5d44c0f4d89e@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261227T113000
 DTEND;TZID=America/New_York:20261227T143000
 SUMMARY:Paul Brouillette - The Music My Father Left Behind
@@ -827,7 +987,7 @@ URL:https://www.thebostoncalendar.com/events/paul-brouillette-the-music-my-fathe
 END:VEVENT
 BEGIN:VEVENT
 UID:c0a8507ed0a5df32cd110c74d1bccd5d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261227T140000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:Live Music Sundays
@@ -837,7 +997,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-sundays--208
 END:VEVENT
 BEGIN:VEVENT
 UID:8de8bd5100360801db892ba2dfab0e7d@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261227T140000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:Boston Pops: Disney's The Muppet Christmas Carol in Concert
@@ -847,7 +1007,7 @@ URL:https://www.thebostoncalendar.com/events/boston-pops-disney-s-the-muppet-chr
 END:VEVENT
 BEGIN:VEVENT
 UID:a390e32dc51966c3d23b0be107f0f057@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261229T193000
 DTEND;TZID=America/New_York:20261229T223000
 SUMMARY:Live Music Tuesdays at Telegraph Hill
@@ -857,7 +1017,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-tuesdays-at-telegraph-hi
 END:VEVENT
 BEGIN:VEVENT
 UID:77ae190a9527c40acbe26fa10dd46ef0@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Live Band Line Dancing at Loretta's
@@ -867,7 +1027,7 @@ URL:https://www.thebostoncalendar.com/events/live-band-line-dancing-at-loretta-s
 END:VEVENT
 BEGIN:VEVENT
 UID:5b5e84360f16108381958a6aba57d742@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Live Music – The Chunky Seltzers
@@ -877,7 +1037,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-the-chunky-seltzers
 END:VEVENT
 BEGIN:VEVENT
 UID:c02e21e4c978496646ad32254a3effca@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T180000
 DTEND;TZID=America/New_York:20261231T210000
 SUMMARY:Jazz Night @ Long Live Roxbury
@@ -887,7 +1047,7 @@ URL:https://www.thebostoncalendar.com/events/jazz-night-long-live-roxbury--156
 END:VEVENT
 BEGIN:VEVENT
 UID:0aa65ab9524e0d3b45254d75ff26daab@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T183000
 DTEND;TZID=America/New_York:20261231T213000
 SUMMARY:Live Music Thursdays at Ward 4
@@ -897,7 +1057,7 @@ URL:https://www.thebostoncalendar.com/events/live-music-thursdays-at-ward-4--204
 END:VEVENT
 BEGIN:VEVENT
 UID:37a078ffcb91a3990f1c2b48f15d8e7c@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Long Live Jazz Night: NYE Pre-Party Performance
@@ -907,7 +1067,7 @@ URL:https://www.thebostoncalendar.com/events/long-live-jazz-night-nye-pre-party-
 END:VEVENT
 BEGIN:VEVENT
 UID:213e91a67532bbc5d8d8093d6ef53ffc@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T223000
 SUMMARY:New Year's Celebration Concert
@@ -917,7 +1077,7 @@ URL:https://www.thebostoncalendar.com/events/new-year-s-celebration-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:181b7d1144f3da00992c9f64d96266b4@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Pigeons Playing Ping Pong - Boston, MA -  Live In Concert
@@ -927,12 +1087,32 @@ URL:https://www.thebostoncalendar.com/events/pigeons-playing-ping-pong-boston-ma
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4d5245038a07206a85d1ec70c93f01@bostonevents
-DTSTAMP:20261206T200634Z
+DTSTAMP:20261210T024041Z
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T213000
 SUMMARY:Friday Live Music & Dinner\ Salyse live Performance
 LOCATION:Greater Boston, MA
 DESCRIPTION:Event info: Friday Live Music & Dinner\ Salyse live Performance\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/friday-live-music-dinner--14
 URL:https://www.thebostoncalendar.com/events/friday-live-music-dinner--14
+END:VEVENT
+BEGIN:VEVENT
+UID:7196ae0a27320d0bd6199676caecd499@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20270108T183000
+DTEND;TZID=America/New_York:20270108T213000
+SUMMARY:Friday Live Music & Dinner\ Salyse live Performance
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Friday Live Music & Dinner\ Salyse live Performance\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/friday-live-music-dinner--15
+URL:https://www.thebostoncalendar.com/events/friday-live-music-dinner--15
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b064095c98dac71ec33e3a90e6ea7e@bostonevents
+DTSTAMP:20261210T024041Z
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T180000
+SUMMARY:South Coast Chamber Music Series: Beloved Immortal
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: South Coast Chamber Music Series: Beloved Immortal\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/south-coast-chamber-music-series-beloved-immortal
+URL:https://www.thebostoncalendar.com/events/south-coast-chamber-music-series-beloved-immortal
 END:VEVENT
 END:VCALENDAR
