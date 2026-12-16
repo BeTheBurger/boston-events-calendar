@@ -6,48 +6,8 @@ X-WR-TIMEZONE:America/New_York
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:39368c0b5f68761434255063f929b172@bostonevents
-DTSTAMP:20261214T033139Z
-DTSTART;TZID=America/New_York:20261215T180000
-DTEND;TZID=America/New_York:20261215T210000
-SUMMARY:Upcycled Sweaterfest
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Upcycled Sweaterfest\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/upcycled-sweaterfest
-URL:https://www.thebostoncalendar.com/events/upcycled-sweaterfest
-END:VEVENT
-BEGIN:VEVENT
-UID:b647381104d45d0aa8f73b3c24305198@bostonevents
-DTSTAMP:20261214T033139Z
-DTSTART;TZID=America/New_York:20261215T180000
-DTEND;TZID=America/New_York:20261215T210000
-SUMMARY:Seaport TMA & MassBike's Winter Cycling Clinic
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Seaport TMA & MassBike's Winter Cycling Clinic\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/seaport-tma-massbike-s-winter-cycling-clinic
-URL:https://www.thebostoncalendar.com/events/seaport-tma-massbike-s-winter-cycling-clinic
-END:VEVENT
-BEGIN:VEVENT
-UID:6cdffb9c3f56ce658bcae2ed07cc7c93@bostonevents
-DTSTAMP:20261214T033139Z
-DTSTART;TZID=America/New_York:20261215T190000
-DTEND;TZID=America/New_York:20261215T220000
-SUMMARY:MIDNIGHT RUNNERS Festive 5K Bootcamp
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: MIDNIGHT RUNNERS Festive 5K Bootcamp\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/midnight-runners-festive-5k-bootcamp
-URL:https://www.thebostoncalendar.com/events/midnight-runners-festive-5k-bootcamp
-END:VEVENT
-BEGIN:VEVENT
-UID:1de19d61b80d66971af1ae47f8dfec47@bostonevents
-DTSTAMP:20261214T033139Z
-DTSTART;TZID=America/New_York:20261216T190000
-DTEND;TZID=America/New_York:20261216T220000
-SUMMARY:READuce, Reuse, Recycle Book Club with QCAN
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: READuce, Reuse, Recycle Book Club with QCAN\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/readuce-reuse-recycle-book-club-with-qcan
-URL:https://www.thebostoncalendar.com/events/readuce-reuse-recycle-book-club-with-qcan
-END:VEVENT
-BEGIN:VEVENT
 UID:db2af47dbf49e381fe1730397068a430@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261217T190000
 DTEND;TZID=America/New_York:20261217T220000
 SUMMARY:Sparkling Wines, and Why Champagne Isn't American, but the Method Is - Wine Class at Bonde
@@ -57,7 +17,7 @@ URL:https://www.thebostoncalendar.com/events/sparkling-wines-and-why-champagne-i
 END:VEVENT
 BEGIN:VEVENT
 UID:b06676e9e2ea3c0d8bc5fe4a069013be@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261217T200000
 DTEND;TZID=America/New_York:20261217T230000
 SUMMARY:Low Lily and the Kathleen Parks Trio
@@ -67,7 +27,7 @@ URL:https://www.thebostoncalendar.com/events/low-lily-and-the-kathleen-parks-tri
 END:VEVENT
 BEGIN:VEVENT
 UID:da2239824df2099669f742eabe012100@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261218T173000
 DTEND;TZID=America/New_York:20261218T203000
 SUMMARY:Walking Talking Men Boston
@@ -77,7 +37,7 @@ URL:https://www.thebostoncalendar.com/events/walking-talking-men-boston--14
 END:VEVENT
 BEGIN:VEVENT
 UID:140f5835dd57b71d088f2921db5edb15@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T130000
 SUMMARY:Painted Burro Harvard Square Square Bottomless Brunch!!
@@ -87,7 +47,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-harvard-square-square
 END:VEVENT
 BEGIN:VEVENT
 UID:8016342409e96b5acbd131abd1132252@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T130000
 SUMMARY:Painted Burro Waltham Bottomless Brunch!!
@@ -97,7 +57,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-waltham-bottomless-br
 END:VEVENT
 BEGIN:VEVENT
 UID:b8240f37fcf65c2aa60a7a2fb87d88a1@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T100000
 DTEND;TZID=America/New_York:20261219T130000
 SUMMARY:Painted Burro Davis Square Bottomless Brunch!!
@@ -107,7 +67,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-davis-square-bottomle
 END:VEVENT
 BEGIN:VEVENT
 UID:75a8d0c5c527ec1eb60315bf03b27f03@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T101500
 DTEND;TZID=America/New_York:20261219T131500
 SUMMARY:PhotoWalks Beacon Hill Tour
@@ -117,7 +77,7 @@ URL:https://www.thebostoncalendar.com/events/photowalks-beacon-hill-tour--514
 END:VEVENT
 BEGIN:VEVENT
 UID:96e166b214c3e4f12e5989b038785a46@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T103000
 DTEND;TZID=America/New_York:20261219T133000
 SUMMARY:Santa Brunch in Braintree! (at Legal Sea Foods)
@@ -126,18 +86,8 @@ DESCRIPTION:Event info: Santa Brunch in Braintree! (at Legal Sea Foods)\n\nInfo/
 URL:https://www.thebostoncalendar.com/events/santa-brunch-in-braintree-at-legal-sea-foods
 END:VEVENT
 BEGIN:VEVENT
-UID:590f431c977abb8b65a9ba4c0d9aec7f@bostonevents
-DTSTAMP:20261214T033139Z
-DTSTART;TZID=America/New_York:20261219T110000
-DTEND;TZID=America/New_York:20261219T140000
-SUMMARY:Bottomless Bubbles, Bites & Flights Brunch at Flight Club | Boston Seaport
-LOCATION:Greater Boston, MA
-DESCRIPTION:Event info: Bottomless Bubbles, Bites & Flights Brunch at Flight Club | Boston Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/bottomless-bubbles-bites-flights-brunch-at-flight-club-boston-seaport--140
-URL:https://www.thebostoncalendar.com/events/bottomless-bubbles-bites-flights-brunch-at-flight-club-boston-seaport--140
-END:VEVENT
-BEGIN:VEVENT
 UID:37e40073de0f9e6a48f657ae57bad382@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T110000
 DTEND;TZID=America/New_York:20261219T140000
 SUMMARY:Reunion Weekend Brunch — $29 All-You-Can-Eat BBQ Brunch & Live DJ
@@ -146,8 +96,288 @@ DESCRIPTION:Event info: Reunion Weekend Brunch — $29 All-You-Can-Eat BBQ Brunc
 URL:https://www.thebostoncalendar.com/events/reunion-weekend-brunch-29-all-you-can-eat-bbq-brunch-live-dj--4
 END:VEVENT
 BEGIN:VEVENT
+UID:590f431c977abb8b65a9ba4c0d9aec7f@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Bottomless Bubbles, Bites & Flights Brunch at Flight Club | Boston Seaport
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Bottomless Bubbles, Bites & Flights Brunch at Flight Club | Boston Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/bottomless-bubbles-bites-flights-brunch-at-flight-club-boston-seaport--140
+URL:https://www.thebostoncalendar.com/events/bottomless-bubbles-bites-flights-brunch-at-flight-club-boston-seaport--140
+END:VEVENT
+BEGIN:VEVENT
+UID:5f5a7cb4d6934cddaed255d976b8b71b@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The Holiday Shoppes at Tuscan Village: Winter Wonderland & Outdoor Holiday Marketplace
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Holiday Shoppes at Tuscan Village: Winter Wonderland & Outdoor Holiday Marketplace\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-holiday-shoppes-at-tuscan-village-winter-wonderland-outdoor-holiday-marketplace
+URL:https://www.thebostoncalendar.com/events/the-holiday-shoppes-at-tuscan-village-winter-wonderland-outdoor-holiday-marketplace
+END:VEVENT
+BEGIN:VEVENT
+UID:694d1e7b3dda8670fc9f14701c56ac2b@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Boston Christmas Trees | Open 7 days a week with free parking | Christmas tree delivery available
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Boston Christmas Trees | Open 7 days a week with free parking | Christmas tree delivery available\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/boston-christmas-trees-open-7-days-a-week-with-free-parking-christmas-tree-delivery-available--5
+URL:https://www.thebostoncalendar.com/events/boston-christmas-trees-open-7-days-a-week-with-free-parking-christmas-tree-delivery-available--5
+END:VEVENT
+BEGIN:VEVENT
+UID:dc52445d38548f78a072bf8362ee501d@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Whoville Holiday Pop-Up at Park-9
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Whoville Holiday Pop-Up at Park-9\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/whoville-holiday-pop-up-at-park-9
+URL:https://www.thebostoncalendar.com/events/whoville-holiday-pop-up-at-park-9
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3fb75669dc790781e3906891ab8296@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Dog-Friendly Holiday Pop-up Bar
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Dog-Friendly Holiday Pop-up Bar\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/dog-friendly-holiday-pop-up-bar
+URL:https://www.thebostoncalendar.com/events/dog-friendly-holiday-pop-up-bar
+END:VEVENT
+BEGIN:VEVENT
+UID:d13dffe0aa014e0698bcb2edb0daf77b@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:de Cordova Sculpture Park and Museum
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: de Cordova Sculpture Park and Museum\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/de-cordova-sculpture-park-and-museum
+URL:https://www.thebostoncalendar.com/events/de-cordova-sculpture-park-and-museum
+END:VEVENT
+BEGIN:VEVENT
+UID:26e9312db86e55f646b12d614f8912f4@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Madhouse Cafe: Boston’s Only Motorcycle Shop
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Madhouse Cafe: Boston’s Only Motorcycle Shop\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/madhouse-cafe
+URL:https://www.thebostoncalendar.com/events/madhouse-cafe
+END:VEVENT
+BEGIN:VEVENT
+UID:b7d393a5bf017628d94f034caa954dac@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The Elephant Walk: Cambodian-French Fusion | South End
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Elephant Walk: Cambodian-French Fusion | South End\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-elephant-walk-cambodian-french-fusion-south-end
+URL:https://www.thebostoncalendar.com/events/the-elephant-walk-cambodian-french-fusion-south-end
+END:VEVENT
+BEGIN:VEVENT
+UID:3dd05b8d7766a174925f985e685209c3@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Rose Kennedy Greenway: Contemporary Public Park
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Rose Kennedy Greenway: Contemporary Public Park\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/rose-kennedy-greenway
+URL:https://www.thebostoncalendar.com/events/rose-kennedy-greenway
+END:VEVENT
+BEGIN:VEVENT
+UID:32f376cf234d417559cfdb5320904204@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Park-9 Dog Bar: Indoor Dog Park & Bar | Everett
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Park-9 Dog Bar: Indoor Dog Park & Bar | Everett\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/park-9-dog-bar-indoor-dog-park-bar-everett
+URL:https://www.thebostoncalendar.com/events/park-9-dog-bar-indoor-dog-park-bar-everett
+END:VEVENT
+BEGIN:VEVENT
+UID:d11342dabeef1be0fb8349d82bbd9568@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The Dog Park @ Suffolk Downs
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Dog Park @ Suffolk Downs\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-dog-park-suffolk-downs
+URL:https://www.thebostoncalendar.com/events/the-dog-park-suffolk-downs
+END:VEVENT
+BEGIN:VEVENT
+UID:765027e2bc0d15aa73e592d3ca1d8723@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Boqueria: Spanish-style tapas & brunch | Seaport
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Boqueria: Spanish-style tapas & brunch | Seaport\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/boqueria-spanish-style-tapas-brunch-seaport
+URL:https://www.thebostoncalendar.com/events/boqueria-spanish-style-tapas-brunch-seaport
+END:VEVENT
+BEGIN:VEVENT
+UID:baba63576b922517546394243d531a1d@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Layla's American Tavern: Modern lunch, brunch & dinner | South Boston
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Layla's American Tavern: Modern lunch, brunch & dinner | South Boston\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/layla-s-american-tavern-modern-lunch-brunch-dinner-south-boston
+URL:https://www.thebostoncalendar.com/events/layla-s-american-tavern-modern-lunch-brunch-dinner-south-boston
+END:VEVENT
+BEGIN:VEVENT
+UID:5457b0fe3eebe19f5683ae86fecfc76d@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:North Point Park Spray Deck
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: North Point Park Spray Deck\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/north-point-park-spray-deck
+URL:https://www.thebostoncalendar.com/events/north-point-park-spray-deck
+END:VEVENT
+BEGIN:VEVENT
+UID:57e1cfb6e176d1d364f609bbde384551@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Parkside Bookshop | South End
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Parkside Bookshop | South End\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/parkside-bookshop-south-end
+URL:https://www.thebostoncalendar.com/events/parkside-bookshop-south-end
+END:VEVENT
+BEGIN:VEVENT
+UID:9283940be6c4150abe41bb1cce34e9c6@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Franklin Park Zoo | Boston
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Franklin Park Zoo | Boston\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/franklin-park-zoo-boston
+URL:https://www.thebostoncalendar.com/events/franklin-park-zoo-boston
+END:VEVENT
+BEGIN:VEVENT
+UID:e86cfe523fd572019dae895f80e686f5@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Holiday Trellis at Christopher Columbus Park 2026
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Holiday Trellis at Christopher Columbus Park 2026\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/holiday-trellis-at-christopher-columbus-park-2022--2
+URL:https://www.thebostoncalendar.com/events/holiday-trellis-at-christopher-columbus-park-2022--2
+END:VEVENT
+BEGIN:VEVENT
+UID:7ee47aa12ddab881af89929711a8b442@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The Art of Banksy Boston 2026 @ Saunders Castle in Park Plaza
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Art of Banksy Boston 2026 @ Saunders Castle in Park Plaza\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-art-of-banksy-boston-2026-saunders-castle-in-park-plaza
+URL:https://www.thebostoncalendar.com/events/the-art-of-banksy-boston-2026-saunders-castle-in-park-plaza
+END:VEVENT
+BEGIN:VEVENT
+UID:44e570aa23ad0ca7406dd8efe45ba95e@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Holiday Lights Spectacular
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Holiday Lights Spectacular\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/holiday-lights-spectacular--3
+URL:https://www.thebostoncalendar.com/events/holiday-lights-spectacular--3
+END:VEVENT
+BEGIN:VEVENT
+UID:8d36f111cc49feeb12415922f14bce1a@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:On Location: Drawing the Outdoors
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: On Location: Drawing the Outdoors\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/on-location-drawing-the-outdoors
+URL:https://www.thebostoncalendar.com/events/on-location-drawing-the-outdoors
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef17d7a504d41145600cb4a49376a80@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:All Aboard! Trains at Science Park at Museum of Science, Boston
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: All Aboard! Trains at Science Park at Museum of Science, Boston\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/all-aboard-trains-at-science-park-at-museum-of-science-boston
+URL:https://www.thebostoncalendar.com/events/all-aboard-trains-at-science-park-at-museum-of-science-boston
+END:VEVENT
+BEGIN:VEVENT
+UID:531fe4afe9377d757d090596af5adf99@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Kilroy Square Outdoor Skating Rink
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Kilroy Square Outdoor Skating Rink\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/kilroy-square-outdoor-skating-rink
+URL:https://www.thebostoncalendar.com/events/kilroy-square-outdoor-skating-rink
+END:VEVENT
+BEGIN:VEVENT
+UID:56a051195390ad8c79cd702047f7e384@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The Providence Outdoor Ice Skating Rink at BankNewport City Center
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The Providence Outdoor Ice Skating Rink at BankNewport City Center\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-providence-outdoor-ice-skating-rink-at-banknewport-city-center
+URL:https://www.thebostoncalendar.com/events/the-providence-outdoor-ice-skating-rink-at-banknewport-city-center
+END:VEVENT
+BEGIN:VEVENT
+UID:89c305d61f1398149cd45b41e535b2da@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Ice Skating in the Fenway: The Rink at 401 Park
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Ice Skating in the Fenway: The Rink at 401 Park\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/ice-skating-in-the-fenway-the-rink-at-401-park--2
+URL:https://www.thebostoncalendar.com/events/ice-skating-in-the-fenway-the-rink-at-401-park--2
+END:VEVENT
+BEGIN:VEVENT
+UID:9ff9d39c67a1cb0c16cb0442dc79f64c@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:Ice Skating on DCR Kelly Outdoor Rink
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Ice Skating on DCR Kelly Outdoor Rink\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/ice-skating-on-dcr-kelly-outdoor-rink
+URL:https://www.thebostoncalendar.com/events/ice-skating-on-dcr-kelly-outdoor-rink
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c152e98072943079933a1bd4d5a6de@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:The 10+ Best Outdoor Ice Skating Rinks in Boston: Winter 2026-2027
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: The 10+ Best Outdoor Ice Skating Rinks in Boston: Winter 2026-2027\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-9-best-outdoor-ice-skating-rinks-in-around-boston-this-winter
+URL:https://www.thebostoncalendar.com/events/the-9-best-outdoor-ice-skating-rinks-in-around-boston-this-winter
+END:VEVENT
+BEGIN:VEVENT
+UID:720e38a0f0ed5049c5b6381f9431a442@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:INNgloo Wonderland at Inn at Hastings Park
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: INNgloo Wonderland at Inn at Hastings Park\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/inngloo-wonderland-at-inn-at-hastings-park
+URL:https://www.thebostoncalendar.com/events/inngloo-wonderland-at-inn-at-hastings-park
+END:VEVENT
+BEGIN:VEVENT
+UID:a3a9ad319643423fcc5c88ded4b9f7de@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T140000
+SUMMARY:North End Pizza Walk
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: North End Pizza Walk\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/north-end-pizza-tour--41
+URL:https://www.thebostoncalendar.com/events/north-end-pizza-tour--41
+END:VEVENT
+BEGIN:VEVENT
 UID:5b15479202b03a173abe2c4d7c1d693c@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T131500
 DTEND;TZID=America/New_York:20261219T161500
 SUMMARY:PhotoWalks Freedom Trail tour
@@ -157,7 +387,7 @@ URL:https://www.thebostoncalendar.com/events/photowalks-freedom-trail-tour--367
 END:VEVENT
 BEGIN:VEVENT
 UID:c1a8c3516d6f266198403b904efd4fd9@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T160000
 DTEND;TZID=America/New_York:20261219T190000
 SUMMARY:Ballet of Lights: Sleeping Beauty in a Sparkling Show
@@ -167,7 +397,7 @@ URL:https://www.thebostoncalendar.com/events/ballet-of-lights-sleeping-beauty-in
 END:VEVENT
 BEGIN:VEVENT
 UID:0418ec8ecb44da0d7a3b5051f3fc0fd9@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T170000
 DTEND;TZID=America/New_York:20261219T200000
 SUMMARY:Solstice Stargazing with Aldrich Astronomical Society
@@ -177,7 +407,7 @@ URL:https://www.thebostoncalendar.com/events/solstice-stargazing-with-aldrich-as
 END:VEVENT
 BEGIN:VEVENT
 UID:909fabbca065dd17d9fa8ceb18f4bcdc@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261219T193000
 DTEND;TZID=America/New_York:20261219T223000
 SUMMARY:Comedy at Summer Shack ($15 + Free Parking)
@@ -187,7 +417,7 @@ URL:https://www.thebostoncalendar.com/events/comedy-at-summer-shack-15-free-park
 END:VEVENT
 BEGIN:VEVENT
 UID:2e6569d775f87fc69dab1a47cf45ec1f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T130000
 SUMMARY:Painted Burro Waltham Bottomless Brunch!!
@@ -197,7 +427,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-waltham-bottomless-br
 END:VEVENT
 BEGIN:VEVENT
 UID:4a33977a6fcf47581c59a5ecb73ce0a2@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T130000
 SUMMARY:Painted Burro Davis Square Bottomless Brunch!!
@@ -207,7 +437,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-davis-square-bottomle
 END:VEVENT
 BEGIN:VEVENT
 UID:31d30bdea8e8508edf9fc98cd0a17db1@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T100000
 DTEND;TZID=America/New_York:20261220T130000
 SUMMARY:Painted Burro Harvard Square Square Bottomless Brunch!!
@@ -216,8 +446,18 @@ DESCRIPTION:Event info: Painted Burro Harvard Square Square Bottomless Brunch!!\
 URL:https://www.thebostoncalendar.com/events/painted-burro-harvard-square-square-bottomless-brunch--48
 END:VEVENT
 BEGIN:VEVENT
+UID:7d7e67a31079417512db5c8176f9f3cd@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261220T100000
+DTEND;TZID=America/New_York:20261220T130000
+SUMMARY:IceFlow Yoga on Ice in The Fenway
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: IceFlow Yoga on Ice in The Fenway\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--14
+URL:https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--14
+END:VEVENT
+BEGIN:VEVENT
 UID:16a06f5376560abf5017e5ccc2eeca8c@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T101500
 DTEND;TZID=America/New_York:20261220T131500
 SUMMARY:PhotoWalks North End Tour
@@ -227,7 +467,7 @@ URL:https://www.thebostoncalendar.com/events/photowalks-north-end-tour--304
 END:VEVENT
 BEGIN:VEVENT
 UID:64779142cd93cd601a1ed2dd5b2473a3@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:Lou's Drag Brunch: 90s Party!
@@ -237,7 +477,7 @@ URL:https://www.thebostoncalendar.com/events/lou-s-drag-brunch-divas-live--9
 END:VEVENT
 BEGIN:VEVENT
 UID:aac7a0e9aa2f3a5c6a429cf5d34cecfb@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:Drag Me To Brunch
@@ -247,7 +487,7 @@ URL:https://www.thebostoncalendar.com/events/drag-me-to-brunch--26
 END:VEVENT
 BEGIN:VEVENT
 UID:2f80705983e6acd0166e38041650aed1@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:The KBFR Sunday Run at Medford Brewing Company
@@ -257,7 +497,7 @@ URL:https://www.thebostoncalendar.com/events/the-kbfr-sunday-run-at-medford-brew
 END:VEVENT
 BEGIN:VEVENT
 UID:b1f8f6bbee305291d8885a00a26c3a3d@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:Marina Bay Holiday Brunch: Cocoa Bar, Live Sax & Waterfront Festivities
@@ -266,8 +506,18 @@ DESCRIPTION:Event info: Marina Bay Holiday Brunch: Cocoa Bar, Live Sax & Waterfr
 URL:https://www.thebostoncalendar.com/events/marina-bay-holiday-brunch-cocoa-bar-live-sax-waterfront-festivities--2
 END:VEVENT
 BEGIN:VEVENT
+UID:88fc500a35dd01b1d8b9e234bd864e64@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261220T110000
+DTEND;TZID=America/New_York:20261220T140000
+SUMMARY:Sunday Run
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Sunday Run\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/sunday-run--8
+URL:https://www.thebostoncalendar.com/events/sunday-run--8
+END:VEVENT
+BEGIN:VEVENT
 UID:873aa6fb1a3a1c069cbbc01fc5d5ee3f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261220T110000
 DTEND;TZID=America/New_York:20261220T140000
 SUMMARY:The Sunday Reunion: All-You-Can-Eat BBQ Brunch & Live DJ Ballack
@@ -277,7 +527,7 @@ URL:https://www.thebostoncalendar.com/events/the-sunday-reunion-all-you-can-eat-
 END:VEVENT
 BEGIN:VEVENT
 UID:e1f9ddaca26de8e98329ca23d19784ce@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261221T173000
 DTEND;TZID=America/New_York:20261221T203000
 SUMMARY:Solstice Teahouse
@@ -287,7 +537,7 @@ URL:https://www.thebostoncalendar.com/events/solstice-teahouse
 END:VEVENT
 BEGIN:VEVENT
 UID:a7c08c73254598823677d3436904258d@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261225T173000
 DTEND;TZID=America/New_York:20261225T203000
 SUMMARY:Walking Talking Men Boston
@@ -297,7 +547,7 @@ URL:https://www.thebostoncalendar.com/events/walking-talking-men-boston--15
 END:VEVENT
 BEGIN:VEVENT
 UID:b74a1bbaf0ce62c35a3882cc13dd1ea7@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T130000
 SUMMARY:Painted Burro Davis Square Bottomless Brunch!!
@@ -307,7 +557,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-davis-square-bottomle
 END:VEVENT
 BEGIN:VEVENT
 UID:8a0fcfc2bd2ffc175dc8f7fba8dc071f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T130000
 SUMMARY:Painted Burro Harvard Square Square Bottomless Brunch!!
@@ -317,7 +567,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-harvard-square-square
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ade0b8eb4f5e08a9decd4d7542efe8@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T100000
 DTEND;TZID=America/New_York:20261226T130000
 SUMMARY:Painted Burro Waltham Bottomless Brunch!!
@@ -327,7 +577,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-waltham-bottomless-br
 END:VEVENT
 BEGIN:VEVENT
 UID:ee15354b287311ad687ef7c88a0893e6@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T140000
 SUMMARY:Reunion Weekend Brunch — $29 All-You-Can-Eat BBQ Brunch & Live DJ
@@ -337,7 +587,7 @@ URL:https://www.thebostoncalendar.com/events/reunion-weekend-brunch-29-all-you-c
 END:VEVENT
 BEGIN:VEVENT
 UID:d29887c3775f6da8e1dca45ed83f7e73@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T110000
 DTEND;TZID=America/New_York:20261226T140000
 SUMMARY:Bottomless Bubbles, Bites & Flights Brunch at Flight Club | Boston Seaport
@@ -347,7 +597,7 @@ URL:https://www.thebostoncalendar.com/events/bottomless-bubbles-bites-flights-br
 END:VEVENT
 BEGIN:VEVENT
 UID:d8424712b4269e5fadc118c60e0d83d2@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T120000
 DTEND;TZID=America/New_York:20261226T150000
 SUMMARY:Mamma Mia! ABBA Fabulous Brunch - Holiday Edition!
@@ -357,7 +607,7 @@ URL:https://www.thebostoncalendar.com/events/mamma-mia-abba-fabulous-brunch-holi
 END:VEVENT
 BEGIN:VEVENT
 UID:a28573fb9dda45e16954fadb8b5d6e2a@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T131500
 DTEND;TZID=America/New_York:20261226T161500
 SUMMARY:PhotoWalks Freedom Trail tour
@@ -367,7 +617,7 @@ URL:https://www.thebostoncalendar.com/events/photowalks-freedom-trail-tour--368
 END:VEVENT
 BEGIN:VEVENT
 UID:37e4dd7daf7e6edfb26f4ad7656632ec@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261226T193000
 DTEND;TZID=America/New_York:20261226T223000
 SUMMARY:Comedy at Summer Shack ($15 + Free Parking)
@@ -377,7 +627,7 @@ URL:https://www.thebostoncalendar.com/events/comedy-at-summer-shack-15-free-park
 END:VEVENT
 BEGIN:VEVENT
 UID:6455e41fd1e6d0a2fbab22a9f2d4d7d6@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T130000
 SUMMARY:Painted Burro Waltham Bottomless Brunch!!
@@ -387,7 +637,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-waltham-bottomless-br
 END:VEVENT
 BEGIN:VEVENT
 UID:524e6a5be57bb006da3373d6a527d004@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T130000
 SUMMARY:Painted Burro Davis Square Bottomless Brunch!!
@@ -397,7 +647,7 @@ URL:https://www.thebostoncalendar.com/events/painted-burro-davis-square-bottomle
 END:VEVENT
 BEGIN:VEVENT
 UID:1f437f998e6a6bac629049b4a854f678@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T130000
 SUMMARY:Painted Burro Harvard Square Square Bottomless Brunch!!
@@ -406,8 +656,28 @@ DESCRIPTION:Event info: Painted Burro Harvard Square Square Bottomless Brunch!!\
 URL:https://www.thebostoncalendar.com/events/painted-burro-harvard-square-square-bottomless-brunch--49
 END:VEVENT
 BEGIN:VEVENT
+UID:2d38344821b928a5a9ddab6fa10e9618@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T130000
+SUMMARY:IceFlow Yoga on Ice in The Fenway
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: IceFlow Yoga on Ice in The Fenway\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--3
+URL:https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--3
+END:VEVENT
+BEGIN:VEVENT
+UID:cd11d5627167985c4e7fe57ae7f912f8@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20261227T100000
+DTEND;TZID=America/New_York:20261227T130000
+SUMMARY:Visit the Zoo Day Food Drive (Free Zoo Admission)
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Visit the Zoo Day Food Drive (Free Zoo Admission)\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/visit-the-zoo-day-food-drive-free-zoo-admission
+URL:https://www.thebostoncalendar.com/events/visit-the-zoo-day-food-drive-free-zoo-admission
+END:VEVENT
+BEGIN:VEVENT
 UID:b7fd1b58979b5fd80b3d28db9aabb11b@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T140000
 SUMMARY:The KBFR Sunday Run at Medford Brewing Company
@@ -417,7 +687,7 @@ URL:https://www.thebostoncalendar.com/events/the-kbfr-sunday-run-at-medford-brew
 END:VEVENT
 BEGIN:VEVENT
 UID:14cdd39f7ffe79c772bf55c11256f7c3@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T140000
 SUMMARY:Drag Me To Brunch
@@ -427,7 +697,7 @@ URL:https://www.thebostoncalendar.com/events/drag-me-to-brunch--27
 END:VEVENT
 BEGIN:VEVENT
 UID:a9b66b66f9e493534537ca4c966fce85@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20261227T110000
 DTEND;TZID=America/New_York:20261227T140000
 SUMMARY:The Sunday Reunion: All-You-Can-Eat BBQ Brunch & Live DJ Ballack
@@ -437,7 +707,7 @@ URL:https://www.thebostoncalendar.com/events/the-sunday-reunion-all-you-can-eat-
 END:VEVENT
 BEGIN:VEVENT
 UID:4d9181c6c27877dc9d5ae9235daa8fc6@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T203000
 SUMMARY:Walking Talking Men Boston
@@ -447,7 +717,7 @@ URL:https://www.thebostoncalendar.com/events/walking-talking-men-boston--16
 END:VEVENT
 BEGIN:VEVENT
 UID:bf5a05ae87247cd753acb1af9da2eb30@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270102T110000
 DTEND;TZID=America/New_York:20270102T140000
 SUMMARY:Reunion Weekend Brunch — $29 All-You-Can-Eat BBQ Brunch & Live DJ
@@ -457,7 +727,7 @@ URL:https://www.thebostoncalendar.com/events/reunion-weekend-brunch-29-all-you-c
 END:VEVENT
 BEGIN:VEVENT
 UID:acac78826e5fa67d158a0d5673dba360@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270102T193000
 DTEND;TZID=America/New_York:20270102T223000
 SUMMARY:Comedy at Summer Shack ($15 + Free Parking)
@@ -466,8 +736,18 @@ DESCRIPTION:Event info: Comedy at Summer Shack ($15 + Free Parking)\n\nInfo/Tick
 URL:https://www.thebostoncalendar.com/events/comedy-at-summer-shack-15-free-parking--59
 END:VEVENT
 BEGIN:VEVENT
+UID:efb51b97a27614d0ae7e762bd1ee7ee4@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T130000
+SUMMARY:IceFlow Yoga on Ice in The Fenway
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: IceFlow Yoga on Ice in The Fenway\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--16
+URL:https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--16
+END:VEVENT
+BEGIN:VEVENT
 UID:07deeedcc857b79101b75adeebaba07f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T140000
 SUMMARY:The KBFR Sunday Run at Medford Brewing Company
@@ -477,7 +757,7 @@ URL:https://www.thebostoncalendar.com/events/the-kbfr-sunday-run-at-medford-brew
 END:VEVENT
 BEGIN:VEVENT
 UID:6563ab8b290a4409a0f2d0baad449ddd@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T140000
 SUMMARY:Drag Me To Brunch
@@ -487,7 +767,7 @@ URL:https://www.thebostoncalendar.com/events/drag-me-to-brunch--28
 END:VEVENT
 BEGIN:VEVENT
 UID:f7795e07ce9a51eeb7e6ff7702401a6f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T140000
 SUMMARY:The Sunday Reunion: All-You-Can-Eat BBQ Brunch & Live DJ Ballack
@@ -497,7 +777,7 @@ URL:https://www.thebostoncalendar.com/events/the-sunday-reunion-all-you-can-eat-
 END:VEVENT
 BEGIN:VEVENT
 UID:58a57a34d28a5cc00d0e4f5d95230e6f@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:MIDNIGHT RUNNERS 5K Bootcamp Run
@@ -507,7 +787,7 @@ URL:https://www.thebostoncalendar.com/events/midnight-runners-5k-bootcamp-run--4
 END:VEVENT
 BEGIN:VEVENT
 UID:13befd305bf5b8709271eb90864d736b@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T203000
 SUMMARY:Walking Talking Men Boston
@@ -517,7 +797,7 @@ URL:https://www.thebostoncalendar.com/events/walking-talking-men-boston--17
 END:VEVENT
 BEGIN:VEVENT
 UID:d33539af402e7f6846e90831903e6c25@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:Skip the Small Talk Millennial Speed-Dating at Park-9 Dog Bar (Monogamous)
@@ -527,7 +807,7 @@ URL:https://www.thebostoncalendar.com/events/skip-the-small-talk-millennial-spee
 END:VEVENT
 BEGIN:VEVENT
 UID:c2252bb583e0be0e09618043f5d2f82a@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270109T110000
 DTEND;TZID=America/New_York:20270109T140000
 SUMMARY:Reunion Weekend Brunch — $29 All-You-Can-Eat BBQ Brunch & Live DJ
@@ -537,7 +817,7 @@ URL:https://www.thebostoncalendar.com/events/reunion-weekend-brunch-29-all-you-c
 END:VEVENT
 BEGIN:VEVENT
 UID:615f6a1e910aba27620b4cac8c697743@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:Comedy at Summer Shack ($15 + Free Parking)
@@ -546,8 +826,18 @@ DESCRIPTION:Event info: Comedy at Summer Shack ($15 + Free Parking)\n\nInfo/Tick
 URL:https://www.thebostoncalendar.com/events/comedy-at-summer-shack-15-free-parking--60
 END:VEVENT
 BEGIN:VEVENT
+UID:3f4aa0d06e9140aa77ff7c1c3a17e624@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20270110T100000
+DTEND;TZID=America/New_York:20270110T130000
+SUMMARY:IceFlow Yoga on Ice in The Fenway
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: IceFlow Yoga on Ice in The Fenway\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--17
+URL:https://www.thebostoncalendar.com/events/iceflow-yoga-on-ice-in-the-fenway--17
+END:VEVENT
+BEGIN:VEVENT
 UID:aaab79ca1debcc21e02056866b536e58@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T140000
 SUMMARY:The KBFR Sunday Run at Medford Brewing Company
@@ -557,7 +847,7 @@ URL:https://www.thebostoncalendar.com/events/the-kbfr-sunday-run-at-medford-brew
 END:VEVENT
 BEGIN:VEVENT
 UID:b21e1ec0373792be11af99949254e4f5@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T140000
 SUMMARY:Drag Me To Brunch
@@ -567,12 +857,22 @@ URL:https://www.thebostoncalendar.com/events/drag-me-to-brunch--29
 END:VEVENT
 BEGIN:VEVENT
 UID:67988babbf123cac9a439a7ba3f5a91d@bostonevents
-DTSTAMP:20261214T033139Z
+DTSTAMP:20261216T205437Z
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T140000
 SUMMARY:The Sunday Reunion: All-You-Can-Eat BBQ Brunch & Live DJ Ballack
 LOCATION:Greater Boston, MA
 DESCRIPTION:Event info: The Sunday Reunion: All-You-Can-Eat BBQ Brunch & Live DJ Ballack\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/the-sunday-reunion-all-you-can-eat-bbq-brunch-live-dj--159
 URL:https://www.thebostoncalendar.com/events/the-sunday-reunion-all-you-can-eat-bbq-brunch-live-dj--159
+END:VEVENT
+BEGIN:VEVENT
+UID:a8067a688541a49d95670ec80393384f@bostonevents
+DTSTAMP:20261216T205437Z
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T203000
+SUMMARY:Walking Talking Men Boston
+LOCATION:Greater Boston, MA
+DESCRIPTION:Event info: Walking Talking Men Boston\n\nInfo/Tickets: https://www.thebostoncalendar.com/events/walking-talking-men-boston--18
+URL:https://www.thebostoncalendar.com/events/walking-talking-men-boston--18
 END:VEVENT
 END:VCALENDAR
